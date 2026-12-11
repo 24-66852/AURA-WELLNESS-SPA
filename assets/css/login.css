@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5ef;
+    color: #183e29;
+}
+
+.navbar {
+    height: 80px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 50px;
+    background: #fffdf9;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #172b20;
+    font-weight: 600;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-login,
+.nav-book {
+    padding: 13px 22px;
+    border-radius: 12px;
+    border: 1px solid #234b32;
+}
+
+.nav-login {
+    background: #204b30;
+    color: white !important;
+}
+
+.nav-book {
+    background: transparent;
+}
+
+.login-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: calc(100vh - 80px);
+}
+
+.brand-panel {
+    background-image: url("../images/login-spa-panel.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.brand-overlay {
+    color: #173e29;
+    text-shadow: 0 1px 5px rgba(255,255,255,.4);
+}
+
+.brand-overlay h1 {
+    font-family: Georgia, serif;
+    font-size: 76px;
+    letter-spacing: 5px;
+}
+
+.brand-overlay h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 23px;
+    margin-top: 30px;
+}
+
+.decorative-line {
+    color: #b79b3e;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.form-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 35px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 55px;
+    background: rgba(255, 253, 249, 0.92);
+    border-radius: 35px;
+    box-shadow: 0 15px 45px rgba(0,0,0,.10);
+}
+
+.login-card h1 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #333;
+    line-height: 1.6;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #bcbcb5;
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background: #fff;
+}
+
+.input-group span {
+    font-size: 23px;
+    margin-right: 18px;
+    color: #204b30;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    background: transparent;
+}
+
+.eye-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 22px 0 30px;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.form-options a {
+    text-decoration: none;
+    color: #204b30;
+    font-weight: bold;
+}
+
+.login-button {
+    width: 100%;
+    padding: 18px;
+    background: #204b30;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #153a24;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 30px 0;
+    color: #333;
+}
+
+.divider span {
+    height: 1px;
+    flex: 1;
+    background: #c9c3b8;
+}
+
+.register-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 17px;
+    border: 1px solid #bcbcb5;
+    border-radius: 15px;
+    color: #183e29;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.error-message {
+    padding: 12px;
+    margin-bottom: 20px;
+    color: #9b2424;
+    background: #fce8e8;
+    border-radius: 10px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-panel {
+        min-height: 400px;
+    }
+
+    .form-panel {
+        padding: 35px 20px;
+    }
+
+    .login-card {
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .brand-overlay h1 {
+        font-size: 55px;
+    }
+
+    .brand-overlay h2 {
+        font-size: 20px;
+    }
+
+    .tagline {
+        font-size: 17px;
+    }
+
+    .login-card h1 {
+        font-size: 32px;
+    }
+
+    .form-options {
+        font-size: 12px;
+    }
+}

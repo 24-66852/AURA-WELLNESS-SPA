@@ -1,0 +1,1475 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+    --cream: #f8f4e9;
+    --cream-light: #fffdf7;
+    --green: #204b38;
+    --green-dark: #173c2d;
+    --sage: #dce2c4;
+    --gold: #b59b60;
+    --text: #183d2e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 70px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--cream-light);
+    position: relative;
+    z-index: 10;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--green);
+    min-width: 250px;
+}
+
+.logo-symbol {
+    font-size: 43px;
+    color: #82915d;
+}
+
+.logo-text {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 42px;
+    line-height: .85;
+    letter-spacing: 4px;
+}
+
+.logo-text small {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 6px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.main-nav a {
+    color: var(--green-dark);
+    padding: 12px 23px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background: #dce0c0;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.login-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--green-dark);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.user-icon {
+    font-size: 23px;
+}
+
+.nav-book-button {
+    background: var(--green);
+    color: white;
+    padding: 12px 19px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: .2s;
+}
+
+.nav-book-button:hover {
+    background: var(--green-dark);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 307px;
+    display: flex;
+    align-items: center;
+    padding: 25px 8.5%;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(23, 59, 42, .91) 0%,
+            rgba(23, 59, 42, .75) 36%,
+            rgba(23, 59, 42, .08) 72%
+        ),
+        url("../images/hero-spa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-eyebrow {
+    display: none;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(36px, 4vw, 49px);
+    font-weight: 600;
+    line-height: .99;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.hero-description {
+    max-width: 560px;
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 18px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #e0e4c3;
+    color: var(--green-dark);
+    padding: 12px 19px;
+    border-radius: 13px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.hero-button:hover {
+    background: #fff;
+}
+
+.hero-button .arrow {
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+/* SERVICES SECTION */
+
+.services-section {
+    padding: 22px 5% 16px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.heading-line {
+    height: 1px;
+    flex: 1;
+    max-width: 220px;
+    background: #a9b17b;
+}
+
+.heading-center {
+    text-align: center;
+}
+
+.lotus-symbol {
+    display: block;
+    color: var(--green);
+    font-size: 28px;
+    line-height: 1;
+}
+
+.heading-center h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+/* SERVICE CARDS */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.service-card {
+    min-width: 0;
+    min-height: 213px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    background: #fffdf7;
+    border-radius: 17px;
+    box-shadow: 0 5px 17px rgba(65, 59, 38, .10);
+    transition: transform .25s, box-shadow .25s;
+}
+
+.service-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(65, 59, 38, .14);
+}
+
+.service-image {
+    min-width: 0;
+    height: 213px;
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.04);
+}
+
+.service-details {
+    padding: 11px 13px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.service-details h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.15;
+    min-height: 39px;
+    margin-bottom: 9px;
+    color: var(--green-dark);
+}
+
+.service-info {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: #263d2e;
+}
+
+.service-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.info-icon {
+    flex-shrink: 0;
+    color: #82915d;
+    font-size: 15px;
+    line-height: 1;
+}
+
+.extra-info {
+    font-size: 10px;
+    color: #657367;
+}
+
+.service-bottom {
+    margin-top: auto;
+    padding-top: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.service-price {
+    display: inline-block;
+    background: #dce2bd;
+    padding: 4px 12px;
+    border-radius: 10px;
+    color: var(--green-dark);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.service-book-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 8px 10px;
+    background: var(--green);
+    color: white;
+    border-radius: 11px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.service-book-button:hover {
+    background: var(--green-dark);
+}
+
+/* SOUNDSCAPE */
+
+.soundscape-section {
+    margin: 10px 3.3% 24px;
+    min-height: 125px;
+    padding: 12px;
+    border-radius: 20px;
+    background: #e7e9d1;
+    display: grid;
+    grid-template-columns: 285px minmax(220px, 1fr) 1px minmax(450px, 1.6fr);
+    align-items: center;
+    gap: 20px;
+}
+
+.soundscape-image {
+    height: 100px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.soundscape-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.soundscape-description h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 29px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    color: var(--green-dark);
+}
+
+.soundscape-description p {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.selected-sound {
+    color: #71804e;
+    font-size: 10px !important;
+    margin-top: 5px;
+}
+
+.sound-divider {
+    width: 1px;
+    height: 90px;
+    background: #a9b17b;
+}
+
+.sound-options {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 9px;
+}
+
+.sound-option {
+    min-height: 90px;
+    padding: 8px 5px;
+    border: 1px solid #c5cda3;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .2);
+    color: var(--green-dark);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: center;
+    transition: .2s;
+}
+
+.sound-option:hover,
+.sound-option.selected {
+    background: #d4ddba;
+    border-color: #899b62;
+}
+
+.sound-icon {
+    font-size: 26px;
+    line-height: 1;
+}
+
+/* WHY CHOOSE AURA */
+
+.why-section {
+    display: grid;
+    grid-template-columns: 1.15fr repeat(4, 1fr);
+    align-items: center;
+    padding: 5px 5% 25px;
+}
+
+.why-heading {
+    padding-right: 20px;
+}
+
+.why-heading h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 33px;
+    line-height: 1.05;
+    color: var(--green);
+}
+
+.why-heading h2 span {
+    font-size: 39px;
+}
+
+.why-item {
+    min-height: 80px;
+    padding: 0 12px;
+    border-left: 1px solid #c4cba5;
+    text-align: center;
+}
+
+.why-icon {
+    display: block;
+    font-size: 28px;
+    color: #83945c;
+    margin-bottom: 5px;
+}
+
+.why-item h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.why-item p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+
+.footer {
+    min-height: 80px;
+    background: #194b36;
+    color: white;
+    padding: 12px 7%;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr .9fr 1.15fr .7fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.footer-lotus {
+    color: #c4ca8e;
+    font-size: 34px;
+}
+
+.footer-logo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+    line-height: .85;
+}
+
+.footer-logo small {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    padding-left: 18px;
+    border-left: 1px solid rgba(255,255,255,.5);
+}
+
+.footer-info p {
+    font-size: 10px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.footer-icon {
+    font-size: 19px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: white;
+    color: var(--green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+/* TABLET */
+
+@media (max-width: 1150px) {
+    .navbar {
+        padding: 12px 3%;
+        flex-wrap: wrap;
+    }
+
+    .brand-logo {
+        min-width: auto;
+    }
+
+    .main-nav {
+        gap: 5px;
+    }
+
+    .main-nav a {
+        padding: 10px 12px;
+    }
+
+    .services-grid {
+        gap: 14px;
+    }
+
+    .service-card {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 170px;
+    }
+
+    .service-details {
+        min-height: 210px;
+    }
+
+    .soundscape-section {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .sound-divider {
+        display: none;
+    }
+
+    .sound-options {
+        grid-column: 1 / -1;
+    }
+
+    .footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+    .navbar {
+        min-height: 70px;
+        justify-content: space-between;
+    }
+
+    .logo-symbol {
+        font-size: 35px;
+    }
+
+    .logo-text {
+        font-size: 32px;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: transparent;
+        color: var(--green);
+        font-size: 27px;
+        cursor: pointer;
+    }
+
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        order: 3;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        text-align: center;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: center;
+        order: 4;
+        padding-bottom: 10px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 360px;
+        padding: 35px 7%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 15px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        grid-template-columns: 42% 58%;
+        min-height: 210px;
+    }
+
+    .service-image {
+        height: 100%;
+        min-height: 210px;
+    }
+
+    .service-details {
+        min-height: 210px;
+    }
+
+    .soundscape-section {
+        grid-template-columns: 1fr;
+        margin: 15px;
+    }
+
+    .soundscape-image {
+        height: 160px;
+    }
+
+    .sound-options {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .why-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px 10px;
+    }
+
+    .why-heading {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    .why-item {
+        border-left: none;
+        border-top: 1px solid #c4cba5;
+        padding-top: 15px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 25px;
+    }
+
+    .footer-brand,
+    .social-links {
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+
+    .footer-info {
+        border-left: none;
+        padding-left: 0;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 420px) {
+    .service-card {
+        grid-template-columns: 1fr;
+    }
+
+    .service-image {
+        height: 190px;
+        min-height: 190px;
+    }
+
+    .service-details {
+        min-height: 220px;
+    }
+
+    .section-heading {
+        gap: 10px;
+    }
+
+    .heading-center h2 {
+        font-size: 23px;
+    }
+
+    .sound-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-info {
+        border-left: none;
+        justify-content: center;
+    }
+}
+    /* ========================================
+   NAVBAR CONSISTENCY FIX
+   Match About Us Design
+======================================== */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    min-height: 70px;
+    padding: 0 6%;
+    box-sizing: border-box;
+    background: var(--cream-light);
+    border: none;
+}
+
+.nav-actions a[href*="logout"],
+.nav-actions a[href="logout.php"],
+.nav-actions a.logout-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--green-dark);
+    color: #fff !important;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+    white-space: nowrap;
+    border: none;
+    transition: background .2s ease;
+}
+
+.nav-actions a[href*="logout"]:hover,
+.nav-actions a.logout-link:hover {
+    background: var(--green);
+    color: #fff !important;
+    text-decoration: none !important;
+}
+
+.nav-actions .login-link {
+    color: var(--green-dark);
+    text-decoration: none;
+}
+
+.nav-actions .nav-book-button {
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+}
+
+.nav-actions .nav-book-button:hover {
+    background: var(--green-dark);
+}
+
+
+
+/* =========================================================
+   AURA CUSTOMER HOME — UPCOMING BOOKING FEATURE
+   Refined cream / forest-green visual system
+========================================================= */
+.home-booking-section {
+    width: min(1510px, 100%);
+    margin: 0 auto;
+    padding: 34px clamp(24px, 7%, 112px) 30px;
+    background:
+        radial-gradient(ellipse at 0% 55%, rgba(215, 224, 190, .22), transparent 26%),
+        linear-gradient(180deg, #fffdf8 0%, #f8f4e9 100%);
+}
+.home-booking-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    margin: 0 0 22px;
+}
+.home-booking-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #647541;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    margin-bottom: 7px;
+}
+.home-booking-eyebrow span {
+    display: inline-block;
+    width: 27px;
+    height: 2px;
+    background: #8b9b4c;
+}
+.home-booking-heading h2 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #123d2c;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(30px, 3.1vw, 43px);
+    font-weight: 700;
+    line-height: 1.05;
+}
+.home-booking-heading h2 i {
+    width: 34px;
+    height: 13px;
+    display: inline-block;
+    border-radius: 100% 0 100% 0;
+    background: #9aaa50;
+    transform: rotate(-13deg);
+    opacity: .9;
+}
+.home-booking-heading p {
+    color: #53665a;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+.home-booking-history-link {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 0 21px;
+    border: 1.5px solid #315e49;
+    border-radius: 13px;
+    color: #174530;
+    background: rgba(255, 253, 247, .8);
+    box-shadow: 0 3px 10px rgba(25, 65, 45, .04);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: .2s ease;
+}
+.home-booking-history-link:hover {
+    background: #e9edd9;
+    transform: translateY(-2px);
+}
+.history-icon { font-size: 18px; }
+.history-arrow { font-size: 21px; margin-left: 3px; }
+.home-booking-card {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 270px;
+    align-items: center;
+    gap: 25px;
+    min-height: 180px;
+    padding: 18px 22px;
+    border: 1px solid #e4ddc8;
+    border-radius: 24px;
+    background: linear-gradient(110deg, #fffefa 0%, #fbf8ed 68%, #f4f2df 100%);
+    box-shadow: 0 10px 26px rgba(54, 65, 43, .09), 0 2px 5px rgba(54, 65, 43, .04);
+    position: relative;
+    overflow: hidden;
+}
+.home-booking-card::after {
+    content: '';
+    position: absolute;
+    right: -24px;
+    top: -35px;
+    width: 125px;
+    height: 125px;
+    border: 20px solid rgba(191, 204, 145, .13);
+    border-radius: 100% 0 100% 0;
+    transform: rotate(22deg);
+    pointer-events: none;
+}
+.home-booking-photo {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    border-radius: 17px;
+    background: #e8e5d4;
+}
+.home-booking-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.home-booking-main { min-width: 0; }
+.home-booking-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+    margin-bottom: 17px;
+}
+.home-booking-title-row h3 {
+    color: #17432f;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(23px, 2.3vw, 31px);
+    font-weight: 700;
+    line-height: 1.1;
+}
+.home-booking-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 32px;
+    padding: 6px 15px;
+    border-radius: 30px;
+    background: #ffdfaa;
+    color: #80501a;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.home-booking-status .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+}
+.home-booking-status.status-confirmed,
+.home-booking-status.status-completed {
+    color: #285d35;
+    background: #e1efca;
+}
+.home-booking-status.status-cancelled,
+.home-booking-status.status-rejected {
+    color: #9b3030;
+    background: #f8dfdc;
+}
+.home-booking-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    color: #294b3b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.home-booking-meta > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 30px;
+}
+.home-booking-meta > span + span {
+    border-left: 1px solid #ded8c5;
+    padding-left: 17px;
+}
+.home-booking-meta .meta-icon {
+    color: #315d42;
+    font-size: 18px;
+    line-height: 1;
+}
+.booking-reference { align-items: center; }
+.booking-reference > span:last-child { display: flex; flex-direction: column; gap: 1px; }
+.booking-reference strong { color: #153e2c; font-size: 12px; letter-spacing: .2px; }
+.home-booking-action {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 22px;
+    border-left: 1px solid #e3ddca;
+    position: relative;
+    z-index: 1;
+}
+.home-booking-view-button {
+    width: 100%;
+    min-height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px 17px;
+    border: 1px solid #174b34;
+    border-radius: 13px;
+    background: #06452d;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 5px 12px rgba(13, 66, 42, .13);
+    transition: .2s ease;
+}
+.home-booking-view-button:hover {
+    background: #123b2b;
+    transform: translateY(-2px);
+}
+.home-booking-view-button span { font-size: 20px; line-height: 1; }
+.home-booking-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #66745a;
+    font-size: 12px;
+    font-style: italic;
+    margin: 18px auto 0;
+    text-align: center;
+}
+.home-booking-note span { color: #6c8650; font-size: 17px; font-style: normal; }
+.home-booking-empty {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 26px;
+    border: 1px solid #e4ddc8;
+    border-radius: 22px;
+    background: #fffdf7;
+    box-shadow: 0 8px 22px rgba(54, 65, 43, .07);
+}
+.home-booking-empty-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    flex: 0 0 58px;
+    place-items: center;
+    border-radius: 17px;
+    background: #e8edda;
+    color: #315d42;
+    font-size: 29px;
+}
+.home-booking-empty h3 { color: #17432f; font-size: 17px; }
+.home-booking-empty p { color: #657367; font-size: 13px; margin-top: 5px; }
+.home-booking-empty .home-booking-view-button { width: auto; margin-left: auto; padding-inline: 22px; }
+
+@media (max-width: 1100px) {
+    .home-booking-section { padding-inline: 4%; }
+    .home-booking-card { grid-template-columns: 175px minmax(0, 1fr); gap: 20px; }
+    .home-booking-photo { height: 132px; }
+    .home-booking-action { grid-column: 2; border-left: 0; border-top: 1px solid #e3ddca; padding: 14px 0 0; justify-content: flex-start; }
+    .home-booking-view-button { max-width: 260px; }
+}
+@media (max-width: 750px) {
+    .home-booking-section { padding: 27px 5% 24px; }
+    .home-booking-heading { align-items: flex-start; flex-direction: column; gap: 15px; margin-bottom: 18px; }
+    .home-booking-heading h2 { font-size: 32px; }
+    .home-booking-heading p { font-size: 12px; }
+    .home-booking-history-link { min-height: 43px; }
+    .home-booking-card { grid-template-columns: 1fr; gap: 15px; padding: 15px; border-radius: 19px; }
+    .home-booking-photo { height: 185px; }
+    .home-booking-title-row { margin-bottom: 12px; }
+    .home-booking-title-row h3 { font-size: 25px; }
+    .home-booking-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 12px; font-size: 11px; }
+    .home-booking-meta > span + span { border-left: 0; padding-left: 0; }
+    .home-booking-meta .meta-icon { font-size: 16px; }
+    .booking-reference strong { font-size: 10px; overflow-wrap: anywhere; }
+    .home-booking-action { grid-column: auto; padding: 14px 0 0; }
+    .home-booking-view-button { max-width: none; width: 100%; }
+    .home-booking-note { font-size: 11px; }
+    .home-booking-empty { align-items: flex-start; flex-wrap: wrap; padding: 18px; }
+    .home-booking-empty .home-booking-view-button { width: 100%; margin-left: 0; }
+}
+@media (max-width: 420px) {
+    .home-booking-heading h2 { font-size: 28px; }
+    .home-booking-meta { grid-template-columns: 1fr; }
+    .home-booking-photo { height: 160px; }
+}
+    
+/* ==========================================
+   AURA — UPCOMING BOOKING FINAL VISUAL FIX
+========================================== */
+
+.home-booking-section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1510px;
+    margin: 0 auto !important;
+    padding: 38px 5.5% 42px !important;
+    background: linear-gradient(180deg, #fffdf8, #f5f1e6) !important;
+    color: #183d2e;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.home-booking-heading {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 24px;
+    margin-bottom: 25px !important;
+}
+
+.home-booking-eyebrow {
+    display: flex !important;
+    align-items: center;
+    gap: 9px;
+    color: #7c8c50;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.home-booking-heading h2 {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: 40px !important;
+    font-weight: 700;
+    color: #173e2c !important;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.home-booking-heading p {
+    font-size: 14px;
+    color: #66756a;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+.home-booking-history-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    min-height: 48px;
+    border: 1px solid #315e49;
+    border-radius: 12px;
+    background: #fffdf8;
+    color: #174530 !important;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.home-booking-history-link:hover {
+    background: #e9edd9;
+}
+
+.home-booking-card {
+    display: grid !important;
+    grid-template-columns: 220px minmax(0, 1fr) 245px;
+    align-items: center;
+    gap: 25px;
+    min-height: 190px;
+    padding: 20px !important;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #e5dfcb;
+    border-radius: 22px;
+    background: linear-gradient(110deg, #fffefa, #f5f3e6) !important;
+    box-shadow: 0 8px 25px rgba(35, 59, 40, .09);
+}
+
+.home-booking-photo {
+    width: 100% !important;
+    height: 150px !important;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #e7e4d6;
+}
+
+.home-booking-photo img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 15px;
+}
+
+.home-booking-main {
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.home-booking-title-row {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.home-booking-title-row h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: 29px !important;
+    color: #173e2c !important;
+    font-weight: 700;
+}
+
+.home-booking-status {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border-radius: 30px;
+    background: #fff0cf;
+    color: #96620e;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.home-booking-status.status-confirmed {
+    background: #e1efce;
+    color: #27632f;
+}
+
+.home-booking-status.status-pending {
+    background: #fff0cf;
+    color: #96620e;
+}
+
+.home-booking-status.status-cancelled {
+    background: #f9dddd;
+    color: #a52b2b;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: currentColor;
+    border-radius: 50%;
+}
+
+.home-booking-meta {
+    display: flex !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12px;
+    color: #53665a;
+}
+
+.home-booking-meta > span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.home-booking-meta strong {
+    display: block;
+    color: #193f2e;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.meta-icon {
+    color: #82934f;
+    font-size: 19px;
+}
+
+.home-booking-action {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    border-left: 1px solid #dedcc9;
+    position: relative;
+    z-index: 1;
+}
+
+.home-booking-view-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 49px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: #174c32 !important;
+    color: #fff !important;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.home-booking-view-button:hover {
+    background: #0e3825 !important;
+    transform: translateY(-2px);
+}
+
+.home-booking-note {
+    text-align: center;
+    color: #77836c;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.home-booking-empty {
+    display: flex !important;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    border: 1px solid #e5dfcb;
+    border-radius: 20px;
+    background: #fffefa;
+    box-shadow: 0 5px 18px rgba(35, 59, 40, .06);
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+    .home-booking-card {
+        grid-template-columns: 175px minmax(0, 1fr);
+    }
+
+    .home-booking-action {
+        grid-column: 2;
+        border-left: none;
+        border-top: 1px solid #dedcc9;
+        padding: 15px 0 0;
+        justify-content: flex-start;
+    }
+
+    .home-booking-view-button {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 650px) {
+    .home-booking-section {
+        padding: 28px 5% !important;
+    }
+
+    .home-booking-heading {
+        align-items: flex-start !important;
+        flex-direction: column;
+    }
+
+    .home-booking-heading h2 {
+        font-size: 32px !important;
+    }
+
+    .home-booking-card {
+        grid-template-columns: 1fr;
+        padding: 16px !important;
+        gap: 17px;
+    }
+
+    .home-booking-photo {
+        height: 190px !important;
+    }
+
+    .home-booking-title-row h3 {
+        font-size: 25px !important;
+    }
+
+    .home-booking-meta {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 13px;
+    }
+
+    .home-booking-action {
+        grid-column: auto;
+        padding: 15px 0 0;
+    }
+
+    .home-booking-view-button {
+        max-width: none;
+        width: 100%;
+    }
+}

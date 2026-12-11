@@ -1,0 +1,30 @@
+AURA WELLNESS & SPA — LOCAL SOUNDSCAPE AUDIO FIX
+
+This package adds the six supplied MP3 files as playable customer booking soundscapes.
+Playback is local HTML5 audio, so it does not require Spotify login, Spotify embed permissions,
+or an external player API.
+
+FILES TO COPY INTO YOUR EXISTING PROJECT ROOT:
+1. booking.php                         -> replace existing booking.php
+2. assets/js/booking.js                -> replace existing assets/js/booking.js
+3. assets/audio/soundscapes/*.mp3      -> copy the entire soundscapes folder to this path
+
+MAPPING (based on the six soundscape cards in booking.php):
+1.mp3 -> Nature Serenity
+2.mp3 -> Ocean Calm
+3.mp3 -> Rainy Retreat
+4.mp3 -> Zen Meditation
+5.mp3 -> Spa Instrumentals
+6.mp3 -> Silent Sanctuary
+
+HOW TO TEST:
+1. Copy the files to the matching paths above.
+2. Keep your existing config, database, images, CSS, and all other project files unchanged.
+3. Open the booking page, go to Preferences, choose a soundscape, then click Play Preview.
+4. Use the native audio controls to seek or pause. The Volume Level selector changes the playback volume.
+5. Change soundscape cards; the previous track stops and the newly selected audio is loaded.
+
+NOTE:
+The supplied files 4.mp3 and 5.mp3 are byte-for-byte identical. They are assigned to Zen Meditation
+and Spa Instrumentals according to the order of the six supplied files. Replace one of them if
+you intended those two options to have different sounds.
